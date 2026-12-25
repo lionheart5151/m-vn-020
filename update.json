@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.0.2.apk.b64",
-  "sha256": "81686be15f8f4a6a2a018cfb4a9925f16292b69c6dc8b303045bc5437c9c75b0",
-  "notes": "إصلاح تحميل ملفات تنسيق وJS صفحة الراوتر: طلبات متسلسلة للراوتر مع إعادة محاولة، إعادة كتابة روابط أوسع، وسجل طلبات في شاشة التشخيص."
+  "versionCode": 4,
+  "versionName": "1.0.3",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.0.3.apk.b64",
+  "sha256": "36af706d06b5a7e5925e93df3c697c10c6eccf3709c3d781d02ecf13017e6591",
+  "notes": "إصلاح تسجيل الدخول: وقف إعادة كتابة نصوص JavaScript اللي كانت ممكن تكسر كود تشفير الباسورد، تمرير POST الدخول الديناميكي، وأخطاء كونسول الجافاسكربت في شاشة التشخيص."
 }
