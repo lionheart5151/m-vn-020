@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.2.0.apk.b64",
-  "sha256": "e04e3b11817eb01a317c592461fd9e4d6e3f14cc0c3c2d3d4479bfe5de7b1885",
-  "notes": "واجهة جديدة بتنقل سفلي وصفحة راوتر بملء الشاشة، أجهزة بأسماء محفوظة وتمييز نوع، إصلاح 403 حالة الخط، تغيير واي فاي وقياس سرعة وQR ضيوف ووضع فاتح/ليلي. جداول الأطفال اتمسحت بشرط المستخدم لأن تنفيذها الأوتوماتيكي مش موثوق."
+  "versionCode": 8,
+  "versionName": "1.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.2.1.apk.b64",
+  "sha256": "313e3d7d822568e68f452c0322f823de764c37b253aa5f78472242b35394c20f",
+  "notes": "إصلاح تثبيت عاجل: نفس v1.2.0 من غير تغيير وظيفي، بس classes.dex في جذر الـ APK بعد ما نسخة 1.2.0 ما اتثبتتش على الموبايل."
 }

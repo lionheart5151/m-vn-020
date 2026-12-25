@@ -236,9 +236,9 @@ https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/update.json
 
 ```json
 {
-  "versionCode": 7,
-  "versionName": "1.2.0",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.2.0.apk.b64",
+  "versionCode": 8,
+  "versionName": "1.2.1",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.2.1.apk.b64",
   "sha256": "<بصمة SHA-256 للـ APK نفسه بعد فك الـ b64>",
   "notes": "وصف قصير للتحديث"
 }
@@ -308,7 +308,14 @@ Status وNetwork وWireless وParental Controls وSystem Tools وغيرها)،
 وطلب `/main/wan.htm` وقع timeout من تكدس الطابور — وده اللي كاش
 الموارد الثابتة وطابور الأولويات في v1.1.0 بيعالجوه.
 
-لسه محتاج تجربة v1.2.0 على الراوتر الحقيقي:
+ملحوظة v1.2.1: نسخة v1.2.0 المنشورة ما اتثبتتش على الموبايل (App not
+installed) لأن البناء اليدوي حط `classes.dex` في مسار `dex/classes.dex`
+بدل جذر الـ APK. v1.2.1 نفس كود v1.2.0 من غير أي تغيير وظيفي، أعيد
+بناؤها يدويًا (aapt2 + kotlinc 2.0.21 + R8 + zipalign + apksigner، لأن
+Gradle daemon عطلان في بيئة البناء) مع `classes.dex` في الجذر، واتأكد
+من بنية الـ APK والتوقيع و`aapt badging` (1.2.1/code 8).
+
+لسه محتاج تجربة v1.2.1 على الراوتر الحقيقي:
 
 - الواجهة الجديدة: صفحة الراوتر بملء الشاشة والمحتوى ظاهر كامل من
   غير قص، والتنقل بين الأقسام الأربعة.
