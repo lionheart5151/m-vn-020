@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.0.1.apk.b64",
-  "sha256": "a3a7dce52fca93fed00cc469bdc9c6b3cab49dba732e84676d5f5fca3dd503a2",
-  "notes": "محرك TLS قديم مدمج في البرنامج لصفحة الراوتر، حفظ اسم المستخدم والباسورد مشفّرين مع ملء تلقائي، وتفعيل التحديث الداخلي."
+  "versionCode": 3,
+  "versionName": "1.0.2",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.0.2.apk.b64",
+  "sha256": "81686be15f8f4a6a2a018cfb4a9925f16292b69c6dc8b303045bc5437c9c75b0",
+  "notes": "إصلاح تحميل ملفات تنسيق وJS صفحة الراوتر: طلبات متسلسلة للراوتر مع إعادة محاولة، إعادة كتابة روابط أوسع، وسجل طلبات في شاشة التشخيص."
 }
