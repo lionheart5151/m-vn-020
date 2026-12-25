@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.0.3.apk.b64",
-  "sha256": "36af706d06b5a7e5925e93df3c697c10c6eccf3709c3d781d02ecf13017e6591",
-  "notes": "إصلاح تسجيل الدخول: وقف إعادة كتابة نصوص JavaScript اللي كانت ممكن تكسر كود تشفير الباسورد، تمرير POST الدخول الديناميكي، وأخطاء كونسول الجافاسكربت في شاشة التشخيص."
+  "versionCode": 5,
+  "versionName": "1.0.4",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.0.4.apk.b64",
+  "sha256": "17a36c86140c4abc7f5faf73d2156646a33c7b8e64e09013a55b9304bf5bac1f",
+  "notes": "إصلاح الصفحة البيضاء بعد تسجيل الدخول: كوكي جلسة الراوتر بقت Path=/ عشان توصل مع طلبات POST /cgi الديناميكية، وهيدر Origin بيترجع لأصل الراوتر. بعد التحديث امسح الجلسة مرة وسجل دخول من جديد."
 }
