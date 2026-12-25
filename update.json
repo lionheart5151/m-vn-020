@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.0.4",
-  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.0.4.apk.b64",
-  "sha256": "17a36c86140c4abc7f5faf73d2156646a33c7b8e64e09013a55b9304bf5bac1f",
-  "notes": "إصلاح الصفحة البيضاء بعد تسجيل الدخول: كوكي جلسة الراوتر بقت Path=/ عشان توصل مع طلبات POST /cgi الديناميكية، وهيدر Origin بيترجع لأصل الراوتر. بعد التحديث امسح الجلسة مرة وسجل دخول من جديد."
+  "versionCode": 6,
+  "versionName": "1.1.0",
+  "apkUrl": "https://raw.githubusercontent.com/lionheart5151/m-vn-020/main/m_VN020-v1.1.0.apk.b64",
+  "sha256": "ba5717a721cdade4993f71509c3a87e9243b7ca3a20bdd3cdd56356f2952bc67",
+  "notes": "الاقتراحات 1-7: قفل بصمة/PIN، أجهزة متصلة وتنبيه جهاز جديد، اختصارات أقسام الراوتر، حالة خط DSL، نسخة احتياطية للإعدادات، جداول أطفال بتنبيهات، سجل انقطاع النت. وإصلاح المحتوى الأبيض بكاش موارد ثابتة وأولويات طلبات في البروكسي."
 }
